@@ -1,7 +1,9 @@
 Welcome to the FileAttach wiki!
 
-Description of package you can see at
+=Description of package
+
+In English:
 https://github.com/13hakta/FileAttach/wiki/FileAttach-(English)
 
 In Russian:
-http://13hakta.ru/dev/modx/fileattach.html
+https://github.com/13hakta/FileAttach/wiki/FileAttach-(Russian)
