@@ -1,6 +1,6 @@
 Welcome to the FileAttach wiki!
 
-=Description of package
+### Description of package
 
 In English:
 https://github.com/13hakta/FileAttach/wiki/FileAttach-(English)
